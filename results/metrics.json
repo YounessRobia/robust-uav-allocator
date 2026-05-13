@@ -1,0 +1,272 @@
+{
+  "nominal_circle": {
+    "inverse": {
+      "pos_rmse_m": 0.3013513742542203,
+      "pos_peak_m": 1.019803902718557,
+      "att_rmse_deg": 1.7266216479870293,
+      "allocator_reported_wrench_rmse": 8.04746325224836e-16,
+      "actual_wrench_rmse": 0.06379811409080212,
+      "thrust_slack_rmse_N": 7.818997388068909e-16,
+      "actual_thrust_error_rmse_N": 0.0383642486902644,
+      "yaw_slack_rmse_Nm": 2.104962300984029e-17,
+      "actual_yaw_error_rmse_Nm": 0.0001842933680960645,
+      "sat_time_fraction": 0.0,
+      "max_abs_yaw_rate_rad_s": 0.026174156998264017
+    },
+    "qp": {
+      "pos_rmse_m": 0.30203518243119226,
+      "pos_peak_m": 1.019803902718557,
+      "att_rmse_deg": 1.7481779054089093,
+      "allocator_reported_wrench_rmse": 0.008781726730579363,
+      "actual_wrench_rmse": 0.06533177630890695,
+      "thrust_slack_rmse_N": 0.00144805813132518,
+      "actual_thrust_error_rmse_N": 0.038695281827678556,
+      "yaw_slack_rmse_Nm": 0.0005641813257531038,
+      "actual_yaw_error_rmse_Nm": 0.00043858571164622656,
+      "sat_time_fraction": 0.0,
+      "max_abs_yaw_rate_rad_s": 0.01807407609408879
+    },
+    "robust": {
+      "pos_rmse_m": 0.3020675052723397,
+      "pos_peak_m": 1.019803902718557,
+      "att_rmse_deg": 1.7514240467608042,
+      "allocator_reported_wrench_rmse": 0.008782380188298708,
+      "actual_wrench_rmse": 0.07352890852253066,
+      "thrust_slack_rmse_N": 0.0014632022689098773,
+      "actual_thrust_error_rmse_N": 0.05077321557876403,
+      "yaw_slack_rmse_Nm": 0.0006322969907410725,
+      "actual_yaw_error_rmse_Nm": 0.0005423785544972539,
+      "sat_time_fraction": 0.0,
+      "max_abs_yaw_rate_rad_s": 0.016303996244909646
+    },
+    "mpc": {
+      "pos_rmse_m": 0.3028816538615081,
+      "pos_peak_m": 1.019803902718557,
+      "att_rmse_deg": 1.5869188801354916,
+      "allocator_reported_wrench_rmse": 0.03328198739663824,
+      "actual_wrench_rmse": 0.046194484504175556,
+      "thrust_slack_rmse_N": 0.017063509787163318,
+      "actual_thrust_error_rmse_N": 0.03616154020953985,
+      "yaw_slack_rmse_Nm": 0.004109164866429814,
+      "actual_yaw_error_rmse_Nm": 0.004113694333250534,
+      "sat_time_fraction": 0.0,
+      "max_abs_yaw_rate_rad_s": 0.0861796209307473
+    }
+  },
+  "partial_fault_gust": {
+    "inverse": {
+      "pos_rmse_m": 0.6193846071215023,
+      "pos_peak_m": 0.7454760403400803,
+      "att_rmse_deg": 11.074020822543844,
+      "allocator_reported_wrench_rmse": 9.869385463673477e-16,
+      "actual_wrench_rmse": 2.0958331835037063,
+      "thrust_slack_rmse_N": 9.338361062884401e-16,
+      "actual_thrust_error_rmse_N": 2.0329778728653007,
+      "yaw_slack_rmse_Nm": 2.3759938653019214e-17,
+      "actual_yaw_error_rmse_Nm": 0.032510411679056515,
+      "sat_time_fraction": 0.0,
+      "max_abs_yaw_rate_rad_s": 0.2244012459088611
+    },
+    "qp": {
+      "pos_rmse_m": 0.6066997850045245,
+      "pos_peak_m": 0.7676834562566967,
+      "att_rmse_deg": 20.42410824496795,
+      "allocator_reported_wrench_rmse": 0.07491320429123248,
+      "actual_wrench_rmse": 2.1043347001542845,
+      "thrust_slack_rmse_N": 5.128937048165606e-07,
+      "actual_thrust_error_rmse_N": 2.0387051416727044,
+      "yaw_slack_rmse_Nm": 0.07491252384398611,
+      "actual_yaw_error_rmse_Nm": 0.10682799236488189,
+      "sat_time_fraction": 0.0,
+      "max_abs_yaw_rate_rad_s": 0.4713467585429572
+    },
+    "robust": {
+      "pos_rmse_m": 0.4341745312190305,
+      "pos_peak_m": 0.6194804894030725,
+      "att_rmse_deg": 95.60886232698961,
+      "allocator_reported_wrench_rmse": 0.3837935164858465,
+      "actual_wrench_rmse": 0.49903039919110176,
+      "thrust_slack_rmse_N": 0.00017612370021896832,
+      "actual_thrust_error_rmse_N": 0.30596833376686317,
+      "yaw_slack_rmse_Nm": 0.3837932984509904,
+      "actual_yaw_error_rmse_Nm": 0.38431738082007216,
+      "sat_time_fraction": 0.0,
+      "max_abs_yaw_rate_rad_s": 9.401822575922996
+    },
+    "mpc": {
+      "pos_rmse_m": 0.41434798548192064,
+      "pos_peak_m": 0.5405012567851303,
+      "att_rmse_deg": 95.73437377467003,
+      "allocator_reported_wrench_rmse": 0.38338469137351344,
+      "actual_wrench_rmse": 0.4705087464871729,
+      "thrust_slack_rmse_N": 0.00018403011962721822,
+      "actual_thrust_error_rmse_N": 0.263209379384743,
+      "yaw_slack_rmse_Nm": 0.38338443502315156,
+      "actual_yaw_error_rmse_Nm": 0.38393401834617613,
+      "sat_time_fraction": 0.0,
+      "max_abs_yaw_rate_rad_s": 9.393992823468434
+    }
+  },
+  "complete_failure": {
+    "inverse": {
+      "pos_rmse_m": 42.12106048368023,
+      "pos_peak_m": 95.80823462666513,
+      "att_rmse_deg": 144.3891023267626,
+      "allocator_reported_wrench_rmse": 8.154203805437445,
+      "actual_wrench_rmse": 12.027852329391981,
+      "thrust_slack_rmse_N": 7.909317765751255,
+      "actual_thrust_error_rmse_N": 11.632469269134795,
+      "yaw_slack_rmse_Nm": 0.17817022510422154,
+      "actual_yaw_error_rmse_Nm": 0.27434057480778806,
+      "sat_time_fraction": 0.976,
+      "max_abs_yaw_rate_rad_s": 4.671510303054105
+    },
+    "qp": {
+      "pos_rmse_m": 48.4882665482304,
+      "pos_peak_m": 110.56302428322795,
+      "att_rmse_deg": 130.37867608718034,
+      "allocator_reported_wrench_rmse": 6.637571294826822,
+      "actual_wrench_rmse": 8.772074269119802,
+      "thrust_slack_rmse_N": 6.256438479379305,
+      "actual_thrust_error_rmse_N": 8.349468642342073,
+      "yaw_slack_rmse_Nm": 0.3246991895370243,
+      "actual_yaw_error_rmse_Nm": 0.34646242672348676,
+      "sat_time_fraction": 0.8,
+      "max_abs_yaw_rate_rad_s": 6.952683864067113
+    },
+    "robust": {
+      "pos_rmse_m": 47.25209566867907,
+      "pos_peak_m": 108.96204537182145,
+      "att_rmse_deg": 148.80761655920526,
+      "allocator_reported_wrench_rmse": 7.595132299386805,
+      "actual_wrench_rmse": 9.613260254704844,
+      "thrust_slack_rmse_N": 7.115478607622886,
+      "actual_thrust_error_rmse_N": 9.208621617188225,
+      "yaw_slack_rmse_Nm": 0.05409305009955304,
+      "actual_yaw_error_rmse_Nm": 0.05498980000763602,
+      "sat_time_fraction": 0.758,
+      "max_abs_yaw_rate_rad_s": 9.35324642632887
+    },
+    "mpc": {
+      "pos_rmse_m": 44.532238878117425,
+      "pos_peak_m": 103.81481293583853,
+      "att_rmse_deg": 144.36498034439052,
+      "allocator_reported_wrench_rmse": 8.93193831040201,
+      "actual_wrench_rmse": 9.022677556559238,
+      "thrust_slack_rmse_N": 8.46996397077555,
+      "actual_thrust_error_rmse_N": 8.540200317810752,
+      "yaw_slack_rmse_Nm": 0.05308271169597605,
+      "actual_yaw_error_rmse_Nm": 0.05947174542423623,
+      "sat_time_fraction": 0.8,
+      "max_abs_yaw_rate_rad_s": 10.073778058890378
+    }
+  },
+  "dynamic_lemniscate_fault": {
+    "inverse": {
+      "pos_rmse_m": 0.5184558471607913,
+      "pos_peak_m": 0.7773919552743528,
+      "att_rmse_deg": 9.894717905754609,
+      "allocator_reported_wrench_rmse": 9.919530303531672e-16,
+      "actual_wrench_rmse": 1.7020609296624103,
+      "thrust_slack_rmse_N": 9.42354492984883e-16,
+      "actual_thrust_error_rmse_N": 1.651052516358313,
+      "yaw_slack_rmse_Nm": 2.3895945187167752e-17,
+      "actual_yaw_error_rmse_Nm": 0.026376544414576132,
+      "sat_time_fraction": 0.0,
+      "max_abs_yaw_rate_rad_s": 0.2626941866680214
+    },
+    "qp": {
+      "pos_rmse_m": 0.517758322090056,
+      "pos_peak_m": 0.7750191983301593,
+      "att_rmse_deg": 17.606786871598402,
+      "allocator_reported_wrench_rmse": 0.05826224121622231,
+      "actual_wrench_rmse": 1.7006188967151092,
+      "thrust_slack_rmse_N": 4.3477473005245635e-07,
+      "actual_thrust_error_rmse_N": 1.6477142476822557,
+      "yaw_slack_rmse_Nm": 0.058261677125105146,
+      "actual_yaw_error_rmse_Nm": 0.0837781327001049,
+      "sat_time_fraction": 0.0,
+      "max_abs_yaw_rate_rad_s": 0.4741412100507996
+    },
+    "robust": {
+      "pos_rmse_m": 0.5533246298012034,
+      "pos_peak_m": 0.9231144578720551,
+      "att_rmse_deg": 96.17851588165082,
+      "allocator_reported_wrench_rmse": 0.37900992279351453,
+      "actual_wrench_rmse": 0.4557326830365743,
+      "thrust_slack_rmse_N": 0.00014664043602018355,
+      "actual_thrust_error_rmse_N": 0.24091769178614836,
+      "yaw_slack_rmse_Nm": 0.3790097704038691,
+      "actual_yaw_error_rmse_Nm": 0.3793134221488531,
+      "sat_time_fraction": 0.0,
+      "max_abs_yaw_rate_rad_s": 9.721646088161497
+    },
+    "mpc": {
+      "pos_rmse_m": 0.506780657824809,
+      "pos_peak_m": 0.744996417811068,
+      "att_rmse_deg": 96.1308578819375,
+      "allocator_reported_wrench_rmse": 0.37863411445905354,
+      "actual_wrench_rmse": 0.4369494878923488,
+      "thrust_slack_rmse_N": 0.0001550679732404575,
+      "actual_thrust_error_rmse_N": 0.21035446044542494,
+      "yaw_slack_rmse_Nm": 0.3786339240319563,
+      "actual_yaw_error_rmse_Nm": 0.3789853079895504,
+      "sat_time_fraction": 0.0,
+      "max_abs_yaw_rate_rad_s": 9.710218807562658
+    }
+  },
+  "failsafe_landing_fault": {
+    "inverse": {
+      "pos_rmse_m": 0.806156596417609,
+      "pos_peak_m": 0.9686687639859038,
+      "att_rmse_deg": 11.113334166446814,
+      "allocator_reported_wrench_rmse": 9.630385592726547e-16,
+      "actual_wrench_rmse": 2.0910910231319257,
+      "thrust_slack_rmse_N": 9.097567494570738e-16,
+      "actual_thrust_error_rmse_N": 2.0285391711880254,
+      "yaw_slack_rmse_Nm": 2.525248491238979e-17,
+      "actual_yaw_error_rmse_Nm": 0.03240559750976545,
+      "sat_time_fraction": 0.0,
+      "max_abs_yaw_rate_rad_s": 0.21014949632524493
+    },
+    "qp": {
+      "pos_rmse_m": 0.8159969442438348,
+      "pos_peak_m": 1.0356146382832525,
+      "att_rmse_deg": 20.265978875436264,
+      "allocator_reported_wrench_rmse": 0.0738039860967904,
+      "actual_wrench_rmse": 2.097573632507528,
+      "thrust_slack_rmse_N": 1.5909142057257908e-06,
+      "actual_thrust_error_rmse_N": 2.0323387529460404,
+      "yaw_slack_rmse_Nm": 0.07380329470690723,
+      "actual_yaw_error_rmse_Nm": 0.10570544834217986,
+      "sat_time_fraction": 0.0,
+      "max_abs_yaw_rate_rad_s": 0.45476273249363486
+    },
+    "robust": {
+      "pos_rmse_m": 0.10279701804558804,
+      "pos_peak_m": 0.2412064244159987,
+      "att_rmse_deg": 97.75146556988068,
+      "allocator_reported_wrench_rmse": 0.3043021050022343,
+      "actual_wrench_rmse": 0.5222900294376936,
+      "thrust_slack_rmse_N": 0.10084534439463107,
+      "actual_thrust_error_rmse_N": 0.311528502179916,
+      "yaw_slack_rmse_Nm": 0.0360585712742064,
+      "actual_yaw_error_rmse_Nm": 0.03632963668145023,
+      "sat_time_fraction": 0.06557377049180328,
+      "max_abs_yaw_rate_rad_s": 10.203356066582453
+    },
+    "mpc": {
+      "pos_rmse_m": 0.09583433078172278,
+      "pos_peak_m": 0.11622866418649898,
+      "att_rmse_deg": 96.85581374575834,
+      "allocator_reported_wrench_rmse": 0.03543863584866215,
+      "actual_wrench_rmse": 0.24582969393560067,
+      "thrust_slack_rmse_N": 0.0012776397451654527,
+      "actual_thrust_error_rmse_N": 0.23521033925289778,
+      "yaw_slack_rmse_Nm": 0.03540417141309044,
+      "actual_yaw_error_rmse_Nm": 0.036509400963526985,
+      "sat_time_fraction": 0.0,
+      "max_abs_yaw_rate_rad_s": 10.495543437219593
+    }
+  }
+}
