@@ -46,7 +46,7 @@ Here `B` is the X-configuration mixer and the **effective** mixer under
 motor degradation is
 
 ```math
-B_{\hat\rho} \;=\; B \,\operatorname{diag}(\hat\rho_1,\,\hat\rho_2,\,\hat\rho_3,\,\hat\rho_4),
+B_{\hat\rho} \;=\; B \,\mathrm{diag}(\hat\rho_1,\,\hat\rho_2,\,\hat\rho_3,\,\hat\rho_4),
 \qquad
 \hat\rho_i \in [0,1].
 ```
@@ -82,7 +82,7 @@ the MPC variant exploits.
 ### 2.1 Inverse mixer
 
 ```math
-u \;=\; \operatorname{clip}\!\bigl(B^{-1}\nu_d,\; u_{\min},\, u_{\max}\bigr).
+u \;=\; \mathrm{clip}\!\bigl(B^{-1}\nu_d,\; u_{\min},\, u_{\max}\bigr).
 ```
 
 Cheap, blind to motor health and to motor bounds (saturation kicks in only
@@ -108,7 +108,7 @@ once `\min_i \hat\rho_i` falls below a threshold:
 
 ```math
 W_\nu^{\text{fault}}
-\;=\;\operatorname{diag}\!\bigl(w_T,\,w_x,\,w_y,\,w_z\bigr),
+\;=\;\mathrm{diag}\!\bigl(w_T,\,w_x,\,w_y,\,w_z\bigr),
 \qquad
 w_T,\,w_x,\,w_y \;\gg\; w_z.
 ```
